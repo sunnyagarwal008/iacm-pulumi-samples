@@ -1,0 +1,10 @@
+name: iacm-sample-py
+runtime:
+  name: python
+  options:
+    toolchain: pip
+    virtualenv: venv
+description: IaCM Pulumi sample (Python). Creates a private S3 bucket and a versioning child resource.
+config:
+  aws:region:
+    value: ap-south-1

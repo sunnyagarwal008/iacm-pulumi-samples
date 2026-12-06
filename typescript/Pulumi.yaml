@@ -1,0 +1,9 @@
+name: iacm-sample-ts
+runtime:
+  name: nodejs
+  options:
+    packagemanager: npm
+description: IaCM Pulumi sample (TypeScript). Creates a private S3 bucket and a versioning child resource.
+config:
+  aws:region:
+    value: ap-south-1
